@@ -1,0 +1,6 @@
+{
+  "name": "Love Confession",
+  "description": "A cute love confession background with a custom tilted thin heart cursor emitting blue hearts, stars, and sparkles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
